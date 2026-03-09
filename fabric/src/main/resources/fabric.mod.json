@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "diagenesis",
+  "version": "${version}",
+  "name": "Diagenesis",
+  "description": "Overhaul of rock and ore generation",
+  "authors": [
+    "kyleplo"
+  ],
+  "contact": {
+    "sources": "https://github.com/kyleplo/diagenesis"
+  },
+  "license": "CC0-1.0",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.kyleplo.diagenesis.fabric.DiagenesisFabric"
+    ],
+    "client": [
+      "com.kyleplo.diagenesis.fabric.client.DiagenesisFabricClient"
+    ]
+  },
+  "mixins": [
+    "diagenesis.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

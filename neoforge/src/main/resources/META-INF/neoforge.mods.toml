@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[10,)"
+issueTrackerURL = "https://github.com/kyleplo/diagenesis"
+license = "LGPL-3.0"
+
+[[mods]]
+modId = "diagenesis"
+version = "${version}"
+displayName = "Diagenesis"
+authors = "kyleplo"
+description = '''
+Overhaul of rock and ore generation'''
+logoFile = "src/main/resources/icon.png"
+
+[[dependencies.diagenesis]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.11,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.diagenesis]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.11,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "diagenesis.mixins.json"
